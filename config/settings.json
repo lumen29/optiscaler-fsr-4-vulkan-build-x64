@@ -1,0 +1,13 @@
+{
+  "package": "OptiScaler FSR 4",
+  "version": "v3.8.4",
+  "buildId": "849f7165",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
