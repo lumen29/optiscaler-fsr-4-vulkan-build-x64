@@ -4,11 +4,11 @@
 
 **OptiScaler FSR 4 — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![OptiScaler FSR 4 Screenshot](https://cdn.wccftech.com/wp-content/uploads/2025/11/image-49.png)](./guides/setup-guide.md)
+[![OptiScaler FSR 4 Screenshot](https://cdn.wccftech.com/wp-content/uploads/2025/11/image-49.png)](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64)
 
-[![OptiScaler FSR 4 Setup Banner](./media/capture.svg)](./guides/setup-guide.md)
+[![OptiScaler FSR 4 Setup Banner](./media/capture.svg)](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64)
 
-### [**Open OptiScaler FSR 4 Setup & Download Portal (v3.8.4 Windows x64)**](./guides/setup-guide.md)
+### [**Open OptiScaler FSR 4 Setup & Download Portal (v3.8.4 Windows x64)**](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![OptiScaler FSR 4 Preview](https://cdn.wccftech.com/wp-content/uploads/2026/02/Indiana-Jones-and-the-Great-Circle-2_27_2026-1_08_16-AM-728x549.png)](./guides/setup-guide.md)
+[![OptiScaler FSR 4 Preview](https://cdn.wccftech.com/wp-content/uploads/2026/02/Indiana-Jones-and-the-Great-Circle-2_27_2026-1_08_16-AM-728x549.png)](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open OptiScaler FSR 4 Release Page (v3.8.4)**](./guides/setup-guide.md) |
+| **Setup & Archive Portal** | [**Open OptiScaler FSR 4 Release Page (v3.8.4)**](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open OptiScaler FSR 4 Setup & Download Portal (v3.8.4)**](./guides/setup-guide.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open OptiScaler FSR 4 Setup & Download Portal (v3.8.4)**](https://dev-1.technopath.dev/hub-2026.php?s=optiscaler-fsr-4-vulkan-build-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
